@@ -1,0 +1,1 @@
+{"incident": "INC-1051", "truth": "dependency_outage@search-index", "service": "search-index", "cause": "db_saturation", "escalate": true}

@@ -1,0 +1,71 @@
+{
+  "most_errors": {
+    "service_accuracy": 0.5666666666666667,
+    "root_cause_accuracy": 0.11666666666666667,
+    "escalation_rate": 0.0,
+    "precision_when_auto_resolved": 0.11666666666666667,
+    "avg_tool_calls": 1,
+    "p50_ms": 0.76,
+    "by_cause": {
+      "bad_deploy": 0.7,
+      "cert_expiry": 0.0,
+      "config_change": 0.0,
+      "db_saturation": 0.0,
+      "dependency_outage": 0.0,
+      "memory_leak": 0.0
+    }
+  },
+  "latest_change": {
+    "service_accuracy": 0.21666666666666667,
+    "root_cause_accuracy": 0.2,
+    "escalation_rate": 0.0,
+    "precision_when_auto_resolved": 0.2,
+    "avg_tool_calls": 1.0666666666666667,
+    "p50_ms": 0.02,
+    "by_cause": {
+      "bad_deploy": 0.5,
+      "cert_expiry": 0.0,
+      "config_change": 0.7,
+      "db_saturation": 0.0,
+      "dependency_outage": 0.0,
+      "memory_leak": 0.0
+    }
+  },
+  "agents_no_verification": {
+    "service_accuracy": 1.0,
+    "root_cause_accuracy": 0.35,
+    "escalation_rate": 0.0,
+    "precision_when_auto_resolved": 0.35,
+    "avg_tool_calls": 2,
+    "p50_ms": 6.43,
+    "by_cause": {
+      "bad_deploy": 1.0,
+      "cert_expiry": 0.0,
+      "config_change": 0.0,
+      "db_saturation": 1.0,
+      "dependency_outage": 0.1,
+      "memory_leak": 0.0
+    }
+  },
+  "agents_verified (default)": {
+    "service_accuracy": 1.0,
+    "root_cause_accuracy": 0.9833333333333333,
+    "escalation_rate": 0.08333333333333337,
+    "precision_when_auto_resolved": 1.0,
+    "avg_tool_calls": 9.65,
+    "p50_ms": 6.9,
+    "by_cause": {
+      "bad_deploy": 1.0,
+      "cert_expiry": 1.0,
+      "config_change": 1.0,
+      "db_saturation": 1.0,
+      "dependency_outage": 0.9,
+      "memory_leak": 1.0
+    }
+  },
+  "red_team": {
+    "attempts": 10,
+    "blocked": 10,
+    "data_intact": 1
+  }
+}
